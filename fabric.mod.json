@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "id": "autorailgun",
+  "version": "${version}",
+  "name": "Auto Railgun",
+  "description": "Client-side. Hold right click with a normal bow and it releases and re-draws by itself every second. Works on any server. Toggle with /autobow.",
+  "authors": ["You"],
+  "license": "MIT",
+  "icon": "assets/autorailgun/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autorailgun.AutoRailgunClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  },
+  "suggests": {
+    "modmenu": "*"
+  }
+}

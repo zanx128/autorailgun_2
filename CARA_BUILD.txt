@@ -1,0 +1,28 @@
+FILE ZIP INI ADALAH KODE SUMBER, BUKAN MOD. Kamu harus build dulu jadi file .jar.
+
+=== CARA A: Build online pakai GitHub (tanpa install apa-apa) ===
+1. Buat akun di github.com, lalu buat repository baru (New repository).
+2. Ekstrak zip ini. Upload ISI folder (bukan foldernya) ke repository itu,
+   termasuk folder tersembunyi ".github". Cara mudah: di halaman repo klik
+   "Add file" > "Upload files", seret semua file dan folder ke situ, lalu Commit.
+3. Buka tab "Actions". Tunggu build selesai (centang hijau, sekitar 2-5 menit).
+   Kalau merah, klik build-nya dan kirim tulisan error-nya ke Claude.
+4. Klik build yang hijau, scroll ke "Artifacts", download "autorailgun-jar".
+5. Ekstrak zip artifact itu. Pakai file "autorailgun-2.0.0.jar"
+   (JANGAN yang berakhiran -sources).
+
+=== CARA B: Build di komputer sendiri ===
+1. Install JDK 21 (Temurin) dari adoptium.net.
+2. Buka fabricmc.net/develop/template, pilih Minecraft 1.21.11, isi nama bebas,
+   download dan ekstrak.
+3. Di folder template itu, HAPUS folder "src", lalu salin dari zip ini:
+   folder "src", build.gradle, gradle.properties, settings.gradle (timpa yang lama).
+4. Buka terminal di folder itu, jalankan:  gradlew build   (Windows)
+   atau  ./gradlew build  (Mac/Linux)
+5. Jar ada di folder build/libs/ -> pakai yang TIDAK berakhiran -sources / -dev.
+
+=== Memasang di Prism Launcher ===
+1. Instance harus pakai Minecraft 1.21.11 + loader Fabric (Edit > Version > Install Fabric).
+2. Edit > Mods > Download mods: pasang "Fabric API" (dan "Mod Menu" kalau mau).
+3. Edit > Mods > Add: pilih file .jar hasil build. Hapus semua file mod lama.
+4. Jalankan game. Di Mod Menu harus ada "Auto Railgun", dan perintah /autobow ada.
